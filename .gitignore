@@ -35,3 +35,30 @@ override.tf.json
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
+
+
+# Terraform state files (sensitive!)
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform/                 # Terraform plugins & module downloads
+.terraform.lock.hcl          # Lock file (optional to include in repo, but often included)
+*.tfvars                     # Variable files that may contain secrets
+*.tfvars.json                # JSON version of tfvars
+# If you have environment-specific secrets
+.env
+.env.* 
+
+# Local IDE or editor files
+*.swp
+*~
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
